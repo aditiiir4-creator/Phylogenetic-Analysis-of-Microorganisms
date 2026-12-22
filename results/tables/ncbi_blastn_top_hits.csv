@@ -1,0 +1,26 @@
+query_species,query_short_name,query_accession,hit_rank,hit_accession,hit_title,identity_pct,align_length,identities,gaps,query_coverage_pct,e_value,bit_score,blast_engine,blast_database
+Escherichia coli,E. coli,NR_102804.1,1,U70214.1:54846..56387:rRNA.1,Escherichia coli 16S rRNA,100.0,1542,1542,0,100.0,0.0,2782.1,BLASTN 2.16.0+,em_rrna_pro
+Escherichia coli,E. coli,NR_102804.1,2,U00096.3:223771..225312:rRNA.3,Escherichia coli str. K-12 substr. MG1655 16S ribosomal RNA,100.0,1542,1542,0,100.0,0.0,2782.1,BLASTN 2.16.0+,em_rrna_pro
+Escherichia coli,E. coli,NR_102804.1,3,MT647245.1:1..1542:rRNA.1,Escherichia sp. partial 16S ribosomal RNA,100.0,1542,1542,0,100.0,0.0,2782.1,BLASTN 2.16.0+,em_rrna_pro
+Escherichia coli,E. coli,NR_102804.1,4,LN832404.1:223939..225480:rRNA.1,Escherichia coli K-12 16S ribosomal RNA of rrnH operon,100.0,1542,1542,0,100.0,0.0,2782.1,BLASTN 2.16.0+,em_rrna_pro
+Escherichia coli,E. coli,NR_102804.1,5,LM993812.1:223771..225312:rRNA.1,Escherichia coli 16S ribosomal RNA,100.0,1542,1542,0,100.0,0.0,2782.1,BLASTN 2.16.0+,em_rrna_pro
+Bacillus subtilis,B. subtilis,NR_112116.2,1,ON624342.1:1..1550:rRNA.1,Bacillus subtilis partial 16S ribosomal RNA,100.0,1550,1550,0,100.0,0.0,2796.5,BLASTN 2.16.0+,em_rrna_pro
+Bacillus subtilis,B. subtilis,NR_112116.2,2,MZ315033.1:1..1550:rRNA.1,Bacillus subtilis partial 16S ribosomal RNA,100.0,1550,1550,0,100.0,0.0,2796.5,BLASTN 2.16.0+,em_rrna_pro
+Bacillus subtilis,B. subtilis,NR_112116.2,3,MW709914.1:1..1550:rRNA.1,Bacillus subtilis partial 16S ribosomal RNA,100.0,1550,1550,0,100.0,0.0,2796.5,BLASTN 2.16.0+,em_rrna_pro
+Bacillus subtilis,B. subtilis,NR_112116.2,4,MT799957.1:1..1550:rRNA.1,Bacillus subtilis partial 16S ribosomal RNA,100.0,1550,1550,0,100.0,0.0,2796.5,BLASTN 2.16.0+,em_rrna_pro
+Bacillus subtilis,B. subtilis,NR_112116.2,5,MT372489.1:1..1550:rRNA.1,Bacillus subtilis partial 16S ribosomal RNA,100.0,1550,1550,0,100.0,0.0,2796.5,BLASTN 2.16.0+,em_rrna_pro
+Staphylococcus aureus,S. aureus,NR_118997.2,1,X68417.1:1..1555:rRNA.1,Staphylococcus aureus 16S ribosomal RNA,100.0,1552,1552,0,100.0,0.0,2800.1,BLASTN 2.16.0+,em_rrna_pro
+Staphylococcus aureus,S. aureus,NR_118997.2,2,OP889689.1:1..1552:rRNA.1,Staphylococcus aureus partial 16S ribosomal RNA,100.0,1552,1552,0,100.0,0.0,2800.1,BLASTN 2.16.0+,em_rrna_pro
+Staphylococcus aureus,S. aureus,NR_118997.2,3,MW453042.1:1..1552:rRNA.1,Staphylococcus aureus partial 16S ribosomal RNA,100.0,1552,1552,0,100.0,0.0,2800.1,BLASTN 2.16.0+,em_rrna_pro
+Staphylococcus aureus,S. aureus,NR_118997.2,4,MN599994.1:1..1552:rRNA.1,Staphylococcus aureus partial 16S ribosomal RNA,100.0,1552,1552,0,100.0,0.0,2800.1,BLASTN 2.16.0+,em_rrna_pro
+Staphylococcus aureus,S. aureus,NR_118997.2,5,MN508958.1:1..1552:rRNA.1,Staphylococcus aureus partial 16S ribosomal RNA,100.0,1552,1552,0,100.0,0.0,2800.1,BLASTN 2.16.0+,em_rrna_pro
+Pseudomonas aeruginosa,P. aeruginosa,NR_117678.1,1,MN490072.1:1..1527:rRNA.1,Pseudomonas aeruginosa partial 16S ribosomal RNA,100.0,1527,1527,0,100.0,0.0,2755.0,BLASTN 2.16.0+,em_rrna_pro
+Pseudomonas aeruginosa,P. aeruginosa,NR_117678.1,2,MN490069.1:1..1527:rRNA.1,Pseudomonas aeruginosa partial 16S ribosomal RNA,100.0,1527,1527,0,100.0,0.0,2755.0,BLASTN 2.16.0+,em_rrna_pro
+Pseudomonas aeruginosa,P. aeruginosa,NR_117678.1,3,MN490068.1:1..1527:rRNA.1,Pseudomonas aeruginosa partial 16S ribosomal RNA,100.0,1527,1527,0,100.0,0.0,2755.0,BLASTN 2.16.0+,em_rrna_pro
+Pseudomonas aeruginosa,P. aeruginosa,NR_117678.1,4,MN490067.1:1..1527:rRNA.1,Pseudomonas aeruginosa partial 16S ribosomal RNA,100.0,1527,1527,0,100.0,0.0,2755.0,BLASTN 2.16.0+,em_rrna_pro
+Pseudomonas aeruginosa,P. aeruginosa,NR_117678.1,5,MN490066.1:1..1527:rRNA.1,Pseudomonas aeruginosa partial 16S ribosomal RNA,100.0,1527,1527,0,100.0,0.0,2755.0,BLASTN 2.16.0+,em_rrna_pro
+Salmonella enterica,S. enterica,NR_119108.1,1,X80681.1:1..1540:rRNA.1,Salmonella enterica subsp. enterica serovar Typhimurium 16S ribosomal RNA,100.0,1539,1539,0,100.0,0.0,2755.0,BLASTN 2.16.0+,em_rrna_pro
+Salmonella enterica,S. enterica,NR_119108.1,2,CP051386.1:4520675..4522226:rRNA.1,Salmonella enterica subsp. enterica serovar Typhimurium 16S ribosomal RNA,99.4,1541,1531,0,100.0,0.0,2733.4,BLASTN 2.16.0+,em_rrna_pro
+Salmonella enterica,S. enterica,NR_119108.1,3,CP051386.1:4477130..4478683:rRNA.1,Salmonella enterica subsp. enterica serovar Typhimurium 16S ribosomal RNA,99.4,1541,1531,0,100.0,0.0,2733.4,BLASTN 2.16.0+,em_rrna_pro
+Salmonella enterica,S. enterica,NR_119108.1,4,CP040651.1:4463931..4465484:rRNA.1,"Salmonella enterica subsp. enterica serovar 1,4,[5],12:i:- 16S ribosomal RNA",99.4,1541,1531,0,100.0,0.0,2733.4,BLASTN 2.16.0+,em_rrna_pro
+Salmonella enterica,S. enterica,NR_119108.1,5,CP040651.1:4420386..4421937:rRNA.1,"Salmonella enterica subsp. enterica serovar 1,4,[5],12:i:- 16S ribosomal RNA",99.4,1541,1531,0,100.0,0.0,2733.4,BLASTN 2.16.0+,em_rrna_pro

@@ -1,0 +1,6 @@
+species,short_name,accession,strain,gram_reaction,shape,phylum,family,length_bp,gc_content_pct
+Escherichia coli,E. coli,NR_102804.1,K-12 substr. MG1655,Negative,Rod,Pseudomonadota,Enterobacteriaceae,1542,54.35
+Bacillus subtilis,B. subtilis,NR_112116.2,IAM 12118,Positive,Rod,Bacillota,Bacillaceae,1550,55.1
+Staphylococcus aureus,S. aureus,NR_118997.2,ATCC 12600,Positive,Cocci,Bacillota,Staphylococcaceae,1552,51.03
+Pseudomonas aeruginosa,P. aeruginosa,NR_117678.1,DSM 50071,Negative,Rod,Pseudomonadota,Pseudomonadaceae,1527,54.29
+Salmonella enterica,S. enterica,NR_119108.1,subsp. enterica serovar Typhimurium ATCC 13311,Negative,Rod,Pseudomonadota,Enterobacteriaceae,1539,54.34

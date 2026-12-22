@@ -1,0 +1,70 @@
+LOCUS       NR_112116               1550 bp    rRNA    linear   BCT 12-MAR-2019
+DEFINITION  Bacillus subtilis strain IAM 12118 16S ribosomal RNA, complete
+            sequence.
+ACCESSION   NR_112116
+VERSION     NR_112116.2
+DBLINK      Project: 33175
+            BioProject: PRJNA33175
+KEYWORDS    RefSeq.
+SOURCE      Bacillus subtilis
+  ORGANISM  Bacillus subtilis
+            Bacteria; Bacillati; Bacillota; Bacilli; Caryophanales;
+            Bacillaceae; Bacillus.
+REFERENCE   1
+  AUTHORS   Goto,K.
+  TITLE     16S rRNA gene sequence of spore-forming bacteria
+  JOURNAL   Published Only in Database (2003)
+REFERENCE   2  (bases 1 to 1550)
+  CONSRTM   NCBI RefSeq Targeted Loci Project
+  TITLE     Direct Submission
+  JOURNAL   Submitted (23-APR-2014) National Center for Biotechnology
+            Information, NIH, Bethesda, MD 20894, USA
+REFERENCE   3  (bases 1 to 1550)
+  AUTHORS   Goto,K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (21-APR-2000) Keiichi Goto, Mitsui Norin Co.Ltd., Food
+            Research Laboratory; 223-1, Miyahara, Fujieda, Shizuoka 426-0133,
+            Japan (E-mail:kgoto@mitsui-norin.co.jp, Tel:81-54-639-0080,
+            Fax:81-54-648-2001)
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from AB042061.
+            
+            On Oct 25, 2017 this sequence version replaced NR_112116.1.
+FEATURES             Location/Qualifiers
+     source          1..1550
+                     /organism="Bacillus subtilis"
+                     /mol_type="rRNA"
+                     /strain="IAM 12118"
+                     /culture_collection="IAM:12118"
+                     /type_material="type strain of Bacillus subtilis"
+                     /db_xref="taxon:1423"
+     rRNA            1..1550
+                     /product="16S ribosomal RNA"
+ORIGIN      
+        1 ttatcggaga gtttgatcct ggctcaggac gaacgctggc ggcgtgccta atacatgcaa
+       61 gtcgagcgga cagatgggag cttgctccct gatgttagcg gcggacgggt gagtaacacg
+      121 tgggtaacct gcctgtaaga ctgggataac tccgggaaac cggggctaat accggatggt
+      181 tgtttgaacc gcatggttca aacataaaag gtggcttcgg ctaccactta cagatggacc
+      241 cgcggcgcat tagctagttg gtgaggtaac ggctcaccaa ggcaacgatg cgtagccgac
+      301 ctgagagggt gatcggccac actgggactg agacacggcc cagactccta cgggaggcag
+      361 cagtagggaa tcttccgcaa tggacgaaag tctgacggag caacgccgcg tgagtgatga
+      421 aggttttcgg atcgtaaagc tctgttgtta gggaagaaca agtaccgttc gaatagggcg
+      481 gtaccttgac ggtacctaac cagaaagcca cggctaacta cgtgccagca gccgcggtaa
+      541 tacgtaggtg gcaagcgttg tccggaatta ttgggcgtaa agggctcgca ggcggtttct
+      601 taagtctgat gtgaaagccc ccggctcaac cggggagggt cattggaaac tggggaactt
+      661 gagtgcagaa gaggagagtg gaattccacg tgtagcggtg aaatgcgtag agatgtggag
+      721 gaacaccagt ggcgaaggcg actctctggt ctgtaactga cgctgaggag cgaaagcgtg
+      781 gggagcgaac aggattagat accctggtag tccacgccgt aaacgatgag tgctaagtgt
+      841 tagggggttt ccgcccctta gtgctgcagc taacgcatta agcactccgc ctggggagta
+      901 cggtcgcaag actgaaactc aaaggaattg acgggggccc gcacaagcgg tggagcatgt
+      961 ggtttaattc gaagcaacgc gaagaacctt accaggtctt gacatcctct gacaatccta
+     1021 gagataggac gtccccttcg ggggcagagt gacaggtggt gcatggttgt cgtcagctcg
+     1081 tgtcgtgaga tgttgggtta agtcccgcaa cgagcgcaac cctggatctt agttgccagc
+     1141 attcagttgg gcactctaag gtgactgccg gtgacaaacc ggaggaaggt ggggatgacg
+     1201 tcaaatcatc atgcccctta tgacctgggc tacacacgtg ctacaatgga cagaacaaag
+     1261 ggcagcgaaa ccgcgaggtt aagccaatcc cacaaatctg ttctcagttc ggatcgcagt
+     1321 ctgcaactcg actgcgtgaa gctggaatcg ctagtaatcg cggatcagca tgccgcggtg
+     1381 aatacgttcc cgggccttgt acacaccgcc cgtcacacca cgagagtttg taacacccga
+     1441 agtcggtgag gtaacctttt aggagccagc cgccgaaggt gggacagatg attggggtga
+     1501 agtcgtaaca aggtagccgt atcggaaggt gcggctggat cacctccttt
+//

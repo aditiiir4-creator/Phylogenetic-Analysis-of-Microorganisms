@@ -1,0 +1,16 @@
+topology_rank,topology_structure,log_likelihood,kappa_est,total_tree_length,aic,bic,delta_logL
+1,"(E_coli, S_enterica) | (B_subtilis, S_aureus) | [P_aeruginosa]",-4882.0054,2.2449,0.45019,9780.01,9822.82,0.0
+2,"(E_coli, P_aeruginosa) | (B_subtilis, S_aureus) | [S_enterica]",-4997.5915,2.138,0.51433,10011.18,10053.99,-115.5861
+3,"(B_subtilis, S_aureus) | (P_aeruginosa, S_enterica) | [E_coli]",-5004.8406,2.1255,0.51927,10025.68,10068.49,-122.8352
+4,"(E_coli, S_enterica) | (B_subtilis, P_aeruginosa) | [S_aureus]",-5230.4657,2.0022,0.57556,10476.93,10519.74,-348.4603
+5,"(E_coli, S_enterica) | (S_aureus, P_aeruginosa) | [B_subtilis]",-5230.4692,2.002,0.5756,10476.94,10519.74,-348.4638
+6,"(B_subtilis, P_aeruginosa) | (S_aureus, S_enterica) | [E_coli]",-5560.7573,1.8654,0.65593,11137.51,11180.32,-678.7519
+7,"(E_coli, S_aureus) | (B_subtilis, P_aeruginosa) | [S_enterica]",-5564.1186,1.8567,0.65729,11144.24,11187.04,-682.1132
+8,"(B_subtilis, S_enterica) | (S_aureus, P_aeruginosa) | [E_coli]",-5572.9213,1.8539,0.65962,11161.84,11204.65,-690.9159
+9,"(E_coli, B_subtilis) | (S_aureus, P_aeruginosa) | [S_enterica]",-5574.1094,1.8527,0.66029,11164.22,11207.02,-692.104
+10,"(E_coli, P_aeruginosa) | (S_aureus, S_enterica) | [B_subtilis]",-5669.1928,1.8411,0.71702,11354.39,11397.19,-787.1874
+11,"(E_coli, P_aeruginosa) | (B_subtilis, S_enterica) | [S_aureus]",-5669.2043,1.8403,0.71712,11354.41,11397.21,-787.1989
+12,"(E_coli, B_subtilis) | (S_aureus, S_enterica) | [P_aeruginosa]",-5676.6357,1.8391,0.71933,11369.27,11412.08,-794.6303
+13,"(E_coli, S_aureus) | (P_aeruginosa, S_enterica) | [B_subtilis]",-5678.2395,1.8324,0.71857,11372.48,11415.28,-796.2341
+14,"(E_coli, S_aureus) | (B_subtilis, S_enterica) | [P_aeruginosa]",-5678.2413,1.8313,0.71902,11372.48,11415.29,-796.2359
+15,"(E_coli, B_subtilis) | (P_aeruginosa, S_enterica) | [S_aureus]",-5678.2428,1.8322,0.71852,11372.49,11415.29,-796.2374

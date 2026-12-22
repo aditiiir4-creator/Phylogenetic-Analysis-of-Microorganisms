@@ -1,0 +1,6 @@
+,E_coli,B_subtilis,S_aureus,P_aeruginosa,S_enterica
+E_coli,100.0,76.3,76.12,85.59,97.2
+B_subtilis,76.3,100.0,91.21,78.3,76.88
+S_aureus,76.12,91.21,100.0,77.79,76.83
+P_aeruginosa,85.59,78.3,77.79,100.0,85.27
+S_enterica,97.2,76.88,76.83,85.27,100.0

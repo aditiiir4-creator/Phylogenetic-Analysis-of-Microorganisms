@@ -1,0 +1,159 @@
+=== Escherichia coli (NR_102804.1) vs Bacillus subtilis (NR_112116.2) ===
+Local BLASTn-style Score: 1423.0 | Identity: 1246/1584 (78.66%) | Gaps: 92 | Coverage: 99.5% / 99.5%
+Global Identity (with gaps): 77.37% | Global Identity (ungapped comparable): 79.19%
+target            7 AGAGTTTGATCATGGCTCAGATTGAACGCTGGCGGCAGGCCTAACACATGCAAGTCGAAC
+                  0 |||||||||||.||||||||...|||||||||||||..||||||.|||||||||||||.|
+query             7 AGAGTTTGATCCTGGCTCAGGACGAACGCTGGCGGCGTGCCTAATACATGCAAGTCGAGC
+
+target           67 GGTAACAGGAAGAAGCTTGCTTCTTTGCTGACG--AGTGGCGGACGGGTGAGTAATGTCT
+                 60 ||--||||...|.||||||||.|----||||.|--||.|||||||||||||||||....|
+query            67 GG--ACAGATGGGAGCTTGCTCC----CTGATGTTAGCGGCGGACGGGTGAGTAACACGT
+
+target          125 GGG-AAACTGCCTGATGGAGGGGGATAACTACTGGAAACGGTAGCTAATACCGCAT----
+                120 |||-||.|||||||...||..|||||||||.|.||||||.|..||||||||||.||----
+query           121 GGGTAACCTGCCTGTAAGACTGGGATAACTCCGGGAAACCGGGGCTAATACCGGATGGTT
+
+
+=== Escherichia coli (NR_102804.1) vs Staphylococcus aureus (NR_118997.2) ===
+Local BLASTn-style Score: 1411.0 | Identity: 1239/1580 (78.42%) | Gaps: 76 | Coverage: 99.7% / 99.7%
+Global Identity (with gaps): 77.64% | Global Identity (ungapped comparable): 79.06%
+target            4 TGAAGAGTTTGATCATGGCTCAGATTGAACGCTGGCGGCAGGCCTAACACATGCAAGTCG
+                  0 ||.|||||||||||.||||||||..||||||||||||||..||||||.||||||||||||
+query             4 TGGAGAGTTTGATCCTGGCTCAGGATGAACGCTGGCGGCGTGCCTAATACATGCAAGTCG
+
+target           64 AACGGTAACAGGA--AGAAGCTTGCTTCTTTGCTGACGAGTGGCGGACGGGTGAGTAATG
+                 60 |.||--|||-|||--||||||||||||||.||.||-..||.|||||||||||||||||..
+query            64 AGCG--AAC-GGACGAGAAGCTTGCTTCTCTGATG-TTAGCGGCGGACGGGTGAGTAACA
+
+target          122 TCTGG-GAAACTGCCTGAT-GGAGGGGGATAACTACTGGAAACGGTAGCTAATACCGCAT
+                120 ..|||-.||.||.|||-||-.||..|||||||||.|.||||||.|.|||||||||||.||
+query           120 CGTGGATAACCTACCT-ATAAGACTGGGATAACTTCGGGAAACCGGAGCTAATACCGGAT
+
+
+=== Escherichia coli (NR_102804.1) vs Pseudomonas aeruginosa (NR_117678.1) ===
+Local BLASTn-style Score: 2027.0 | Identity: 1339/1544 (86.72%) | Gaps: 30 | Coverage: 99.4% / 99.9%
+Global Identity (with gaps): 85.35% | Global Identity (ungapped comparable): 86.30%
+target            9 AGTTTGATCATGGCTCAGATTGAACGCTGGCGGCAGGCCTAACACATGCAAGTCGAACGG
+                  0 |||||||||.||||||||||||||||||||||||||||||||||||||||||||||.|||
+query             0 AGTTTGATCCTGGCTCAGATTGAACGCTGGCGGCAGGCCTAACACATGCAAGTCGAGCGG
+
+target           69 TAACAGGAA-GAAGCTTGCTTCTTTGCTGACGAGTGGCGGACGGGTGAGTAATGTCTGGG
+                 60 ----|.|||-|.|||||||-||.|.|.|-.|-||.|||||||||||||||||||.||.||
+query            60 ----ATGAAGGGAGCTTGC-TCCTGGAT-TC-AGCGGCGGACGGGTGAGTAATGCCTAGG
+
+target          128 AAACTGCCTGATGGAGGGGGATAACTACTGGAAACGGTAGCTAATACCGCATAACGTC--
+                120 ||.|||||||.|.|.||||||||||..|.||||||||..|||||||||||||-|||||--
+query           113 AATCTGCCTGGTAGTGGGGGATAACGTCCGGAAACGGGCGCTAATACCGCAT-ACGTCCT
+
+
+=== Escherichia coli (NR_102804.1) vs Salmonella enterica (NR_119108.1) ===
+Local BLASTn-style Score: 2836.0 | Identity: 1494/1542 (96.89%) | Gaps: 4 | Coverage: 99.9% / 100.0%
+Global Identity (with gaps): 96.69% | Global Identity (ungapped comparable): 96.88%
+target            1 AATTGAAGAGTTTGATCATGGCTCAGATTGAACGCTGGCGGCAGGCCTAACACATGCAAG
+                  0 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query             0 AATTGAAGAGTTTGATCATGGCTCAGATTGAACGCTGGCGGCAGGCCTAACACATGCAAG
+
+target           61 TCGAACGGTAACAGGAAGAAGCTTGCTTCTTTGCTGACGAGTGGCGGACGGGTGAGTAAT
+                 60 ||||||||||||||||||.|||||||-.|||.|||....|||||||||||||||||||||
+query            60 TCGAACGGTAACAGGAAGCAGCTTGC-NCTTCGCTNNNNAGTGGCGGACGGGTGAGTAAT
+
+target          121 GTCTGGGAAACTGCCTGATGGAGGGGGATAACTACTGGAAACGGTAGCTAATACCGCATA
+                120 |||||||||||||||||||||||||||||||||||||||||||||.||||||||||||||
+query           119 GTCTGGGAAACTGCCTGATGGAGGGGGATAACTACTGGAAACGGTGGCTAATACCGCATA
+
+
+=== Bacillus subtilis (NR_112116.2) vs Staphylococcus aureus (NR_118997.2) ===
+Local BLASTn-style Score: 2485.0 | Identity: 1436/1558 (92.17%) | Gaps: 15 | Coverage: 100.0% / 99.9%
+Global Identity (with gaps): 91.90% | Global Identity (ungapped comparable): 92.37%
+target            0 TTATCGGAGAGTTTGATCCTGGCTCAGGACGAACGCTGGCGGCGTGCCTAATACATGCAA
+                  0 ||||-||||||||||||||||||||||||.||||||||||||||||||||||||||||||
+query             1 TTAT-GGAGAGTTTGATCCTGGCTCAGGATGAACGCTGGCGGCGTGCCTAATACATGCAA
+
+target           60 GTCGAGCGGACAGATG-GGAGCTTGC-TCCCTGATGTTAGCGGCGGACGGGTGAGTAACA
+                 60 ||||||||.||.||.|-|.|||||||-||.||||||||||||||||||||||||||||||
+query            60 GTCGAGCGAACGGACGAGAAGCTTGCTTCTCTGATGTTAGCGGCGGACGGGTGAGTAACA
+
+target          118 CGTGGGTAACCTGCCTGTAAGACTGGGATAACTCCGGGAAACCGGGGCTAATACCGGATG
+                120 |||||.||||||.|||.||||||||||||||||.|||||||||||.|||||||||||||.
+query           120 CGTGGATAACCTACCTATAAGACTGGGATAACTTCGGGAAACCGGAGCTAATACCGGATA
+
+
+=== Bacillus subtilis (NR_112116.2) vs Pseudomonas aeruginosa (NR_117678.1) ===
+Local BLASTn-style Score: 1528.0 | Identity: 1254/1563 (80.23%) | Gaps: 58 | Coverage: 99.4% / 100.0%
+Global Identity (with gaps): 78.93% | Global Identity (ungapped comparable): 80.86%
+target            9 AGTTTGATCCTGGCTCAGGACGAACGCTGGCGGCGTGCCTAATACATGCAAGTCGAGCGG
+                  0 ||||||||||||||||||...|||||||||||||..||||||.|||||||||||||||||
+query             0 AGTTTGATCCTGGCTCAGATTGAACGCTGGCGGCAGGCCTAACACATGCAAGTCGAGCGG
+
+target           69 ACAGATGGGAGCTTGCTCCCTGATGTTAGCGGCGGACGGGTGAGTAACACGTGGGTAACC
+                 60 |-.||.|||||||||||||..|||-|.||||||||||||||||||||..|.|.||-||.|
+query            60 A-TGAAGGGAGCTTGCTCCTGGAT-TCAGCGGCGGACGGGTGAGTAATGCCTAGG-AATC
+
+target          129 TGCCTGTAAGACTGGGATAAC-TCCGGGAAACCGGGGCTAATACCGGATGGTTGTTTGAA
+                120 ||||||..||...||||||||-|||-||||||.||.||||||||||.||--..||-----
+query           117 TGCCTGGTAGTGGGGGATAACGTCC-GGAAACGGGCGCTAATACCGCAT--ACGT-----
+
+
+=== Bacillus subtilis (NR_112116.2) vs Salmonella enterica (NR_119108.1) ===
+Local BLASTn-style Score: 1427.0 | Identity: 1249/1585 (78.80%) | Gaps: 96 | Coverage: 99.5% / 99.5%
+Global Identity (with gaps): 77.44% | Global Identity (ungapped comparable): 79.01%
+target            7 AGAGTTTGATCCTGGCTCAGGACGAACGCTGGCGGCGTGCCTAATACATGCAAGTCGAGC
+                  0 |||||||||||.||||||||...|||||||||||||..||||||.|||||||||||||.|
+query             6 AGAGTTTGATCATGGCTCAGATTGAACGCTGGCGGCAGGCCTAACACATGCAAGTCGAAC
+
+target           67 GG--ACAGATGGGAGCTTGC---TCCCTGATGTTAGCGGCGGACGGGTGAGTAACACGTG
+                 60 ||--||||...|.|||||||---||.||--....||.|||||||||||||||||....||
+query            66 GGTAACAGGAAGCAGCTTGCNCTTCGCT--NNNNAGTGGCGGACGGGTGAGTAATGTCTG
+
+target          122 GGTAACCTGCCTGTAAGACTGGGATAACTCCGGGAAACCGGGGCTAATACCGGATGGTTG
+                120 ||-||.|||||||...||..|||||||||.|.||||||.|.|||||||||||.||-----
+query           124 GG-AAACTGCCTGATGGAGGGGGATAACTACTGGAAACGGTGGCTAATACCGCAT-----
+
+
+=== Staphylococcus aureus (NR_118997.2) vs Pseudomonas aeruginosa (NR_117678.1) ===
+Local BLASTn-style Score: 1474.0 | Identity: 1246/1566 (79.57%) | Gaps: 62 | Coverage: 99.4% / 100.0%
+Global Identity (with gaps): 78.08% | Global Identity (ungapped comparable): 79.78%
+target            9 AGTTTGATCCTGGCTCAGGATGAACGCTGGCGGCGTGCCTAATACATGCAAGTCGAGCGA
+                  0 ||||||||||||||||||..||||||||||||||..||||||.||||||||||||||||.
+query             0 AGTTTGATCCTGGCTCAGATTGAACGCTGGCGGCAGGCCTAACACATGCAAGTCGAGCGG
+
+target           69 ACGGACGAGAAGCTTGCTTCTCTGATGTTAGCGGCGGACGGGTGAGTAACACGT-GGATA
+                 60 |-.||.|-|.||||||||.||-.|||-|.||||||||||||||||||||..|.|-||--|
+query            60 A-TGAAG-GGAGCTTGCTCCT-GGAT-TCAGCGGCGGACGGGTGAGTAATGCCTAGG--A
+
+target          128 ACCTACCTATAAGACTGGGATAACTTCGGGAAACCGGAGCTAATACCGGATAATATTTTG
+                120 |.||.|||...||...||||||||.||.||||||.||.||||||||||.||-|..|..||
+query           114 ATCTGCCTGGTAGTGGGGGATAACGTCCGGAAACGGGCGCTAATACCGCAT-ACGTCCTG
+
+
+=== Staphylococcus aureus (NR_118997.2) vs Salmonella enterica (NR_119108.1) ===
+Local BLASTn-style Score: 1413.0 | Identity: 1240/1579 (78.53%) | Gaps: 76 | Coverage: 99.7% / 99.7%
+Global Identity (with gaps): 77.68% | Global Identity (ungapped comparable): 79.05%
+target            4 TGGAGAGTTTGATCCTGGCTCAGGATGAACGCTGGCGGCGTGCCTAATACATGCAAGTCG
+                  0 ||.|||||||||||.||||||||..||||||||||||||..||||||.||||||||||||
+query             3 TGAAGAGTTTGATCATGGCTCAGATTGAACGCTGGCGGCAGGCCTAACACATGCAAGTCG
+
+target           64 AGCG--AAC-GGACGAGAAGCTTG--CTTCTCTGATGTTAGCGGCGGACGGGTGAGTAAC
+                 60 |.||--|||-|||--||.||||||--||||.||--....||.|||||||||||||||||.
+query            63 AACGGTAACAGGA--AGCAGCTTGCNCTTCGCT--NNNNAGTGGCGGACGGGTGAGTAAT
+
+target          119 ACGTGGATAACCTACCT-ATAAGACTGGGATAACTTCGGGAAACCGGAGCTAATACCGGA
+                120 ...|||-.||.||.|||-||-.||..|||||||||.|.||||||.|..||||||||||.|
+query           119 GTCTGG-GAAACTGCCTGAT-GGAGGGGGATAACTACTGGAAACGGTGGCTAATACCGCA
+
+
+=== Pseudomonas aeruginosa (NR_117678.1) vs Salmonella enterica (NR_119108.1) ===
+Local BLASTn-style Score: 1974.0 | Identity: 1329/1543 (86.13%) | Gaps: 30 | Coverage: 99.9% / 99.4%
+Global Identity (with gaps): 84.75% | Global Identity (ungapped comparable): 85.64%
+target            0 AGTTTGATCCTGGCTCAGATTGAACGCTGGCGGCAGGCCTAACACATGCAAGTCGAGCGG
+                  0 |||||||||.||||||||||||||||||||||||||||||||||||||||||||||.|||
+query             8 AGTTTGATCATGGCTCAGATTGAACGCTGGCGGCAGGCCTAACACATGCAAGTCGAACGG
+
+target           60 ----ATGAAGGGAGCTTGCTCCTGGAT--TCAGCGGCGGACGGGTGAGTAATGCCTAGGA
+                 60 ----|.|||-|.|||||||.|.|.|.|--..||.|||||||||||||||||||.||.|||
+query            68 TAACAGGAA-GCAGCTTGCNCTTCGCTNNNNAGTGGCGGACGGGTGAGTAATGTCTGGGA
+
+target          114 ATCTGCCTGGTAGTGGGGGATAACGTCCGGAAACGGGCGCTAATACCGCAT-ACGTC-CT
+                120 |.|||||||.|.|.||||||||||..|.||||||||..|||||||||||||-|||||-|-
+query           127 AACTGCCTGATGGAGGGGGATAACTACTGGAAACGGTGGCTAATACCGCATAACGTCGC-
+

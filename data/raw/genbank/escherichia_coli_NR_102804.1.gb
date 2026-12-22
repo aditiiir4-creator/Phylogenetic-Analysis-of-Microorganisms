@@ -1,0 +1,97 @@
+LOCUS       NR_102804               1542 bp    rRNA    linear   BCT 02-FEB-2015
+DEFINITION  Escherichia coli str. K-12 substr. MG1655 strain K-12 16S ribosomal
+            RNA, complete sequence.
+ACCESSION   NR_102804
+VERSION     NR_102804.1
+DBLINK      Project: 33175
+            BioProject: PRJNA33175
+KEYWORDS    RefSeq.
+SOURCE      Escherichia coli str. K-12 substr. MG1655
+  ORGANISM  Escherichia coli str. K-12 substr. MG1655
+            Bacteria; Proteobacteria; Gammaproteobacteria; Enterobacteriales;
+            Enterobacteriaceae; Escherichia.
+REFERENCE   1  (bases 1 to 1542)
+  AUTHORS   Riley,M., Abe,T., Arnaud,M.B., Berlyn,M.K., Blattner,F.R.,
+            Chaudhuri,R.R., Glasner,J.D., Horiuchi,T., Keseler,I.M., Kosuge,T.,
+            Mori,H., Perna,N.T., Plunkett,G. 3rd, Rudd,K.E., Serres,M.H.,
+            Thomas,G.H., Thomson,N.R., Wishart,D. and Wanner,B.L.
+  TITLE     Escherichia coli K-12: a cooperatively developed annotation
+            snapshot--2005
+  JOURNAL   Nucleic Acids Res. 34 (1), 1-9 (2006)
+   PUBMED   16397293
+REFERENCE   2  (bases 1 to 1542)
+  AUTHORS   Blattner,F.R., Plunkett,G. 3rd, Bloch,C.A., Perna,N.T., Burland,V.,
+            Riley,M., Collado-Vides,J., Glasner,J.D., Rode,C.K., Mayhew,G.F.,
+            Gregor,J., Davis,N.W., Kirkpatrick,H.A., Goeden,M.A., Rose,D.J.,
+            Mau,B. and Shao,Y.
+  TITLE     The complete genome sequence of Escherichia coli K-12
+  JOURNAL   Science 277 (5331), 1453-1462 (1997)
+   PUBMED   9278503
+REFERENCE   3  (bases 1 to 1542)
+  CONSRTM   NCBI RefSeq Targeted Loci Project
+  TITLE     Direct Submission
+  JOURNAL   Submitted (09-MAY-2013) National Center for Biotechnology
+            Information, NIH, Bethesda, MD 20894, USA
+REFERENCE   4  (bases 1 to 1542)
+  AUTHORS   Rudd,K.E.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (24-APR-2007) Department of Biochemistry and Molecular
+            Biology, University of Miami Miller School of Medicine, 118 Gautier
+            Bldg., Miami, FL 33136, USA
+  REMARK    Annotation update from ecogene.org as a multi-database
+            collaboration
+REFERENCE   5  (bases 1 to 1542)
+  AUTHORS   Plunkett,G. III.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-OCT-1998) Laboratory of Genetics, University of
+            Wisconsin, 425G Henry Mall, Madison, WI 53706-1580, USA
+REFERENCE   6  (bases 1 to 1542)
+  AUTHORS   Blattner,F.R. and Plunkett,G. III.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-SEP-1997) Laboratory of Genetics, University of
+            Wisconsin, 425G Henry Mall, Madison, WI 53706-1580, USA
+REFERENCE   7  (bases 1 to 1542)
+  AUTHORS   Blattner,F.R. and Plunkett,G. III.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (16-JAN-1997) Laboratory of Genetics, University of
+            Wisconsin, 425G Henry Mall, Madison, WI 53706-1580, USA
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence is identical to U00096:223771-225312.
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..1542
+                     /organism="Escherichia coli str. K-12 substr. MG1655"
+                     /mol_type="rRNA"
+                     /strain="K-12"
+                     /sub_strain="MG1655"
+                     /db_xref="taxon:511145"
+     rRNA            1..1542
+                     /product="16S ribosomal RNA"
+ORIGIN      
+        1 aaattgaaga gtttgatcat ggctcagatt gaacgctggc ggcaggccta acacatgcaa
+       61 gtcgaacggt aacaggaaga agcttgcttc tttgctgacg agtggcggac gggtgagtaa
+      121 tgtctgggaa actgcctgat ggagggggat aactactgga aacggtagct aataccgcat
+      181 aacgtcgcaa gaccaaagag ggggaccttc gggcctcttg ccatcggatg tgcccagatg
+      241 ggattagcta gtaggtgggg taacggctca cctaggcgac gatccctagc tggtctgaga
+      301 ggatgaccag ccacactgga actgagacac ggtccagact cctacgggag gcagcagtgg
+      361 ggaatattgc acaatgggcg caagcctgat gcagccatgc cgcgtgtatg aagaaggcct
+      421 tcgggttgta aagtactttc agcggggagg aagggagtaa agttaatacc tttgctcatt
+      481 gacgttaccc gcagaagaag caccggctaa ctccgtgcca gcagccgcgg taatacggag
+      541 ggtgcaagcg ttaatcggaa ttactgggcg taaagcgcac gcaggcggtt tgttaagtca
+      601 gatgtgaaat ccccgggctc aacctgggaa ctgcatctga tactggcaag cttgagtctc
+      661 gtagaggggg gtagaattcc aggtgtagcg gtgaaatgcg tagagatctg gaggaatacc
+      721 ggtggcgaag gcggccccct ggacgaagac tgacgctcag gtgcgaaagc gtggggagca
+      781 aacaggatta gataccctgg tagtccacgc cgtaaacgat gtcgacttgg aggttgtgcc
+      841 cttgaggcgt ggcttccgga gctaacgcgt taagtcgacc gcctggggag tacggccgca
+      901 aggttaaaac tcaaatgaat tgacgggggc ccgcacaagc ggtggagcat gtggtttaat
+      961 tcgatgcaac gcgaagaacc ttacctggtc ttgacatcca cagaactttc cagagatgga
+     1021 ttggtgcctt cgggaactgt gagacaggtg ctgcatggct gtcgtcagct cgtgttgtga
+     1081 aatgttgggt taagtcccgc aacgagcgca acccttatct tttgttgcca gcggtccggc
+     1141 cgggaactca aaggagactg ccagtgataa actggaggaa ggtggggatg acgtcaagtc
+     1201 atcatggccc ttacgaccag ggctacacac gtgctacaat ggcgcataca aagagaagcg
+     1261 acctcgcgag agcaagcgga cctcataaag tgcgtcgtag tccggattgg agtctgcaac
+     1321 tcgactccat gaagtcggaa tcgctagtaa tcgtggatca gaatgccacg gtgaatacgt
+     1381 tcccgggcct tgtacacacc gcccgtcaca ccatgggagt gggttgcaaa agaagtaggt
+     1441 agcttaacct tcgggagggc gcttaccact ttgtgattca tgactggggt gaagtcgtaa
+     1501 caaggtaacc gtaggggaac ctgcggttgg atcacctcct ta
+//

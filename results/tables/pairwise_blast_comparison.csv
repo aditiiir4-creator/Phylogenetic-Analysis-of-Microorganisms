@@ -1,0 +1,11 @@
+species_a,short_a,accession_a,species_b,short_b,accession_b,same_family,same_gram_reaction,local_score,local_align_len_bp,local_identities,local_mismatches,local_gaps,local_identity_pct,query_coverage_a_pct,query_coverage_b_pct,global_align_len_bp,global_identities,global_full_identity_pct,global_ungapped_identity_pct
+Escherichia coli,E. coli,NR_102804.1,Salmonella enterica,S. enterica,NR_119108.1,True,True,2836.0,1542,1494,44,4,96.89,99.94,100.0,1542,1491,96.69,96.88
+Bacillus subtilis,B. subtilis,NR_112116.2,Staphylococcus aureus,S. aureus,NR_118997.2,False,True,2485.0,1558,1436,107,15,92.17,100.0,99.94,1555,1429,91.9,92.37
+Escherichia coli,E. coli,NR_102804.1,Pseudomonas aeruginosa,P. aeruginosa,NR_117678.1,False,True,2027.0,1544,1339,175,30,86.72,99.35,99.93,1543,1317,85.35,86.3
+Pseudomonas aeruginosa,P. aeruginosa,NR_117678.1,Salmonella enterica,S. enterica,NR_119108.1,False,True,1974.0,1543,1329,184,30,86.13,99.93,99.42,1541,1306,84.75,85.64
+Bacillus subtilis,B. subtilis,NR_112116.2,Pseudomonas aeruginosa,P. aeruginosa,NR_117678.1,False,False,1528.0,1563,1254,251,58,80.23,99.42,100.0,1557,1229,78.93,80.86
+Staphylococcus aureus,S. aureus,NR_118997.2,Pseudomonas aeruginosa,P. aeruginosa,NR_117678.1,False,False,1474.0,1566,1246,258,62,79.57,99.42,100.0,1556,1215,78.08,79.78
+Bacillus subtilis,B. subtilis,NR_112116.2,Salmonella enterica,S. enterica,NR_119108.1,False,False,1427.0,1585,1249,240,96,78.8,99.48,99.55,1560,1208,77.44,79.01
+Escherichia coli,E. coli,NR_102804.1,Bacillus subtilis,B. subtilis,NR_112116.2,False,False,1423.0,1584,1246,246,92,78.66,99.48,99.48,1564,1210,77.37,79.19
+Staphylococcus aureus,S. aureus,NR_118997.2,Salmonella enterica,S. enterica,NR_119108.1,False,False,1413.0,1579,1240,263,76,78.53,99.68,99.74,1559,1211,77.68,79.05
+Escherichia coli,E. coli,NR_102804.1,Staphylococcus aureus,S. aureus,NR_118997.2,False,False,1411.0,1580,1239,265,76,78.42,99.68,99.68,1561,1212,77.64,79.06

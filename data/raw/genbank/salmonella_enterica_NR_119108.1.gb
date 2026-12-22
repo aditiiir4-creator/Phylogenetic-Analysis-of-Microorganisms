@@ -1,0 +1,78 @@
+LOCUS       NR_119108               1539 bp    rRNA    linear   BCT 12-MAR-2019
+DEFINITION  Salmonella enterica subsp. enterica serovar Typhimurium strain ATCC
+            13311 16S ribosomal RNA, partial sequence.
+ACCESSION   NR_119108
+VERSION     NR_119108.1
+DBLINK      Project: 33175
+            BioProject: PRJNA33175
+KEYWORDS    RefSeq.
+SOURCE      Salmonella enterica subsp. enterica serovar Typhimurium (Salmonella
+            typhimurium)
+  ORGANISM  Salmonella enterica subsp. enterica serovar Typhimurium
+            Bacteria; Pseudomonadati; Pseudomonadota; Gammaproteobacteria;
+            Enterobacterales; Enterobacteriaceae; Salmonella.
+REFERENCE   1  (bases 1 to 1539)
+  AUTHORS   Cilia,V., Lafay,B. and Christen,R.
+  TITLE     Sequence heterogeneities among 16S ribosomal RNA sequences, and
+            their effect on phylogenetic analyses at the species level
+  JOURNAL   Mol. Biol. Evol. 13 (3), 451-461 (1996)
+   PUBMED   8742634
+REFERENCE   2
+  AUTHORS   Cilia,V., Lafay,B. and Christen,R.
+  TITLE     Existence of sequence heterogeneities among the seven operons of
+            the rrn family in Escherichia coli - Small subunit ribosomal RNA
+            heterogeneity, phylogenetic and taxonomic implications
+  JOURNAL   Unpublished
+REFERENCE   3  (bases 1 to 1539)
+  CONSRTM   NCBI RefSeq Targeted Loci Project
+  TITLE     Direct Submission
+  JOURNAL   Submitted (28-APR-2014) National Center for Biotechnology
+            Information, NIH, Bethesda, MD 20894, USA
+REFERENCE   4  (bases 1 to 1539)
+  AUTHORS   Lafay,B.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-JUL-1994) B. Lafay, CNRS & Universite Paris 6,
+            Station Zoologique, Observatoire Oceanologique, Villefranche Sur
+            Mer, 06230, FRANCE
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence is identical to X80681:2-1540.
+FEATURES             Location/Qualifiers
+     source          1..1539
+                     /organism="Salmonella enterica subsp. enterica serovar
+                     Typhimurium"
+                     /mol_type="rRNA"
+                     /strain="ATCC 13311"
+                     /serovar="Typhimurium"
+                     /culture_collection="ATCC:13311"
+                     /type_material="type strain of Salmonella typhimurium"
+                     /db_xref="taxon:90371"
+     rRNA            <1..>1539
+                     /product="16S ribosomal RNA"
+ORIGIN      
+        1 aattgaagag tttgatcatg gctcagattg aacgctggcg gcaggcctaa cacatgcaag
+       61 tcgaacggta acaggaagca gcttgcnctt cgctnnnnag tggcggacgg gtgagtaatg
+      121 tctgggaaac tgcctgatgg agggggataa ctactggaaa cggtggctaa taccgcataa
+      181 cgtcgcaaga ccaaagaggg ggaccttcgg gcctcttgcc atcagatgtg cccagatggg
+      241 attagctagt tggtgaggta acggctcacc aaggcgacga tccctagctg gtctgagagg
+      301 atgaccagcc acactggaac tgagacacgg tccagactcc tacgggaggc agcagtgggg
+      361 aatattgcac aatgggcgca agcctgatgc agccatgccg cgtgtatgaa gaaggccttc
+      421 gggttgtaaa gtactttcag cggggaggaa ggtgttgtgg ttaataaccg cagcaattga
+      481 cgttacccgc agaagaagca ccggctaact ccgtgccagc agccgcggta atacggaggg
+      541 tgcaagcgtt aatcggaatt actgggcgta aagcgcacgc aggcggtctg tcaagtcgga
+      601 tgtgaaatcc ccgggctcaa cctgggaact gcattcgaaa ctggcaggct tgagtcttgt
+      661 agaggggggt agaattccag gtgtagcggt gaaatgcgta gagatctgga ggaataccgg
+      721 tggcgaaggc ggccccctgg acaaagactg acgctcaggt gcgaaagcgt ggggagcaaa
+      781 caggattaga taccctggta gtccacgccg taaacgatgt ctacttggag gttgtgccct
+      841 tgaggcgtgg cttccggacg taacgcgtta agtagaccgc ctggggagta cggccgcaag
+      901 gttaaaactc aaatgaattg acgggggccg cacaagcggt ggagcatgtg gtttaattcg
+      961 atgcaacgcg aagaacctta cctggtcttg acatccacag aagaatccag agatggattg
+     1021 gtgccttcgg gaactgtgag acaggtgctg catggctgtc gtcagctcgt gttgtgaaat
+     1081 gttgggttaa gtcccgcaac gagcgcaacc cttatccttt gttgccagcg attaggtcgg
+     1141 gaactcaaag gagactgcca gtgataaact ggaggaaggt ggggatgacg tcaagtcatc
+     1201 atggccctta cgaccagggc tacacacgtg ctacaatggc gcatacaaag agaagcgacc
+     1261 tcgcgagagc aagcggacct cataaagtgc gtcgtagtcc ggattggagt ctgcaactcg
+     1321 actccatgaa gtcggaatcg ctagtaatcg tggatcagaa tgccacggtg aatacgttcc
+     1381 cgggccttgt acacaccgcc cgtcacacca tgggagtggg ttgcaaaaga agtaggtagc
+     1441 ttaaccttcg ggagggcgct taccactttg tgattcatga ctggggtgaa gtcgtaacaa
+     1501 ggtaaccgta gggnaacctg cggttggatc acctcctta
+//

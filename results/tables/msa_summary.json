@@ -1,0 +1,14 @@
+{
+  "num_sequences": 5,
+  "alignment_length_bp": 1557,
+  "strictly_conserved_columns": 1059,
+  "strictly_conserved_pct": 68.02,
+  "variable_ungapped_columns": 459,
+  "variable_ungapped_pct": 29.48,
+  "parsimony_informative_sites": 295,
+  "singleton_variable_sites": 183,
+  "gap_containing_columns": 39,
+  "gap_containing_pct": 2.5,
+  "mean_column_conservation_pct": 87.6,
+  "mean_shannon_entropy_bits": 0.3151
+}

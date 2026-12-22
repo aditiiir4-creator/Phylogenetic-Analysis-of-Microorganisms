@@ -1,0 +1,71 @@
+LOCUS       NR_118997               1552 bp    rRNA    linear   BCT 12-MAR-2019
+DEFINITION  Staphylococcus aureus strain ATCC 12600 16S ribosomal RNA, complete
+            sequence.
+ACCESSION   NR_118997
+VERSION     NR_118997.2
+DBLINK      Project: 33175
+            BioProject: PRJNA33175
+KEYWORDS    RefSeq.
+SOURCE      Staphylococcus aureus
+  ORGANISM  Staphylococcus aureus
+            Bacteria; Bacillati; Bacillota; Bacilli; Caryophanales;
+            Staphylococcaceae; Staphylococcus.
+REFERENCE   1  (bases 1 to 1552)
+  AUTHORS   Ludwig,W., Kirchof,G., Klugbauer,N., Weizenegger,M., Betzl,D.,
+            Ehrmann,M., Hertel,C., Jilg,S., Tatzel,R., Zitzelsberger,H.,
+            Liebl,S., Hochberger,M., Shah,J., Lane,D. and Wallnoef,P.R.
+  TITLE     Complete 23S ribosomal RNA sequences of Gram-positive Bacteria with
+            a low DNA G+C content
+  JOURNAL   Syst. Appl. Microbiol. 15, 487-501 (1992)
+REFERENCE   2  (bases 1 to 1552)
+  CONSRTM   NCBI RefSeq Targeted Loci Project
+  TITLE     Direct Submission
+  JOURNAL   Submitted (28-APR-2014) National Center for Biotechnology
+            Information, NIH, Bethesda, MD 20894, USA
+REFERENCE   3  (bases 1 to 1552)
+  AUTHORS   Ludwig,W.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (08-SEP-1992) W. Ludwig, Lehrst. fuer Mikrobiologie TU
+            Muenchen, Arcisstr. 21, 8000 Muenchen 2, FRG
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from X68417.
+            
+            On Oct 25, 2017 this sequence version replaced NR_118997.1.
+FEATURES             Location/Qualifiers
+     source          1..1552
+                     /organism="Staphylococcus aureus"
+                     /mol_type="rRNA"
+                     /strain="ATCC 12600"
+                     /culture_collection="ATCC:12600"
+                     /type_material="type strain of Staphylococcus aureus"
+                     /db_xref="taxon:1280"
+     rRNA            1..1552
+                     /product="16S ribosomal RNA"
+ORIGIN      
+        1 tttatggaga gtttgatcct ggctcaggat gaacgctggc ggcgtgccta atacatgcaa
+       61 gtcgagcgaa cggacgagaa gcttgcttct ctgatgttag cggcggacgg gtgagtaaca
+      121 cgtggataac ctacctataa gactgggata acttcgggaa accggagcta ataccggata
+      181 atattttgaa ccgcatggtt caaaagtgaa agacggtctt gctgtcactt atagatggat
+      241 ccgcgctgca ttagctagtt ggtaaggtaa cggcttacca aggcaacgat acgtagccga
+      301 cctgagaggg tgatcggcca cactggaact gagacacggt ccagactcct acgggaggca
+      361 gcagtaggga atcttccgca atgggcgaaa gcctgacgga gcaacgccgc gtgagtgatg
+      421 aaggtcttcg gatcgtaaaa ctctgttatt agggaagaac atatgtgtaa gtaactgtgc
+      481 acatcttgac ggtacctaat cagaaagcca cggctaacta cgtgccagca gccgcggtaa
+      541 tacgtaggtg gcaagcgtta tccggaatta ttgggcgtaa agcgcgcgta ggcggttttt
+      601 taagtctgat gtgaaagccc acggctcaac cgtggagggt cattggaaac tggaaaactt
+      661 gagtgcagaa gaggaaagtg gaattccatg tgtagcggtg aaatgcgcag agatatggag
+      721 gaacaccagt ggcgaaggcg actttctggt ctgtaactga cgctgatgtg cgaaagcgtg
+      781 gggatcaaac aggattagat accctggtag tccacgccgt aaacgatgag tgctaagtgt
+      841 tagggggttt ccgcccctta gtgctgcagc taacgcatta agcactccgc ctggggagta
+      901 cgaccgcaag gttgaaactc aaaggaattg acggggaccc gcacaagcgg tggagcatgt
+      961 ggtttaattc gaagcaacgc gaagaacctt accaaatctt gacatccttt gacaactcta
+     1021 gagatagagc cttccccttc gggggacaaa gtgacaggtg gtgcatggtt gtcgtcagct
+     1081 cgtgtcgtga gatgttgggt taagtcccgc aacgagcgca acccttaagc ttagttgcca
+     1141 tcattaagtt gggcactcta agttgactgc cggtgacaaa ccggaggaag gtggggatga
+     1201 cgtcaaatca tcatgcccct tatgatttgg gctacacacg tgctacaatg gacaatacaa
+     1261 agggcagcga aaccgcgagg tcaagcaaat cccataaagt tgttctcagt tcggattgta
+     1321 gtctgcaact cgactacatg aagctggaat cgctagtaat cgtagatcag catgctacgg
+     1381 tgaatacgtt cccgggtatt gtacacaccg cccgtcacac cacgagagtt tgtaacaccc
+     1441 gaagccggtg gagtaacctt ttaggagcta gccgtcgaag gtgggacaaa tgattggggt
+     1501 gaagtcgtaa caaggtagcc gtatcggaag gtgcggctgg atcacctcct tt
+//
